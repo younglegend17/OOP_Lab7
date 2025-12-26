@@ -1,0 +1,23 @@
+# ninja log v6
+39	2967	7884422506504566	CMakeFiles/tests.dir/src/squirrel.cpp.obj	8f59340ece6e0f8b
+8	13345	7884422506179304	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	2bcbfbe21dcc565c
+31	2867	7884422506414565	CMakeFiles/DungeonMain.dir/src/druid.cpp.obj	8658280f465938dc
+13347	13532	7884422639571854	lib/libgtest.a	b9db7345c18fbb06
+13534	13650	7884422641441903	lib/libgtest_main.a	18ca78d5f8bf58ae
+24	3226	7884422506344519	CMakeFiles/DungeonMain.dir/src/npc.cpp.obj	9cf53d23a26dc9c4
+13650	13986	7884422642601869	tests.exe	e354232a363c7d1a
+26	3040	7884422506364540	CMakeFiles/DungeonMain.dir/src/squirrel.cpp.obj	c77731d27ac4006
+4924	5071	7884423547810950	DungeonMain.exe	fdd93b3bc0292773
+13532	13669	7884422641421848	lib/libgmock.a	257972c15045846b
+13	3419	7884422506239346	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	5b610048dd1bbaf
+43	2970	7884422506534599	CMakeFiles/tests.dir/src/orc.cpp.obj	b0f1f471f727fe62
+53	4268	7884422506664595	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	8cf2fb5f5d37f99c
+47	3104	7884422506574558	CMakeFiles/tests.dir/src/druid.cpp.obj	47c376574175b9d1
+11	6440	7884422506209293	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	6d2d3d779ecff0e7
+13669	13773	7884422642791925	lib/libgmock_main.a	4008db1afd877d72
+8	4923	7884423498649709	CMakeFiles/DungeonMain.dir/src/main.cpp.obj	a59185e5e8fbf72a
+34	6495	7884422506444553	CMakeFiles/tests.dir/test/tests01.cpp.obj	d24f2a97716c4849
+28	2894	7884422506384548	CMakeFiles/DungeonMain.dir/src/orc.cpp.obj	2504b6d705e75508
+36	3338	7884422506464551	CMakeFiles/tests.dir/src/npc.cpp.obj	b0e441d8ce59b799
+9	4961	7884425365824311	CMakeFiles/DungeonMain.dir/src/main.cpp.obj	a59185e5e8fbf72a
+4962	5113	7884425415349725	DungeonMain.exe	fdd93b3bc0292773
